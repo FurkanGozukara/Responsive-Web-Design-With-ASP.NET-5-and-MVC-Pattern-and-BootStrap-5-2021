@@ -1,5 +1,7 @@
 # ASP.NET Core MVC Full Course - C# And BootStrap Version - Responsive Web Programming With Tutorials 👨‍💻 (FREE) - 2023
 
+**Lecture pages with chapter notes and full transcripts on furkangozukara.com:** [ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 1: First Web Application](https://furkangozukara.com/videos/asp-net-core-5-mvc-bootstrap-responsive-web-programming-lecture-1/) · [ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 2 : Views and Controllers](https://furkangozukara.com/videos/asp-net-core-5-mvc-bootstrap-responsive-web-programming-lecture-2/) · [ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 3 : More Controllers & Views](https://furkangozukara.com/videos/asp-net-core-5-mvc-bootstrap-responsive-web-programming-lecture-3/)
+
 Remastered videos of this course are available on https://www.youtube.com/@CodeInNet
 
 The remastered video playlist : https://www.youtube.com/playlist?list=PLdCdTIJgqkdFQ8pEZLZLsQIbze1KNEqWA
